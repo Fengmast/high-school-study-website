@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>高中数学学习助手 - 学霸解题系统</title>
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <!-- 首页 -->
+  <div id="home-page" class="page active">
+    <header class="home-header">
+      <h1>🎓 高中数学学习助手</h1>
+      <p class="subtitle">学霸解题思路，助你攻克数学难关</p>
+    </header>
+
+    <div class="container">
+      <section class="intro-section">
+        <h2>为什么选择我们？</h2>
+        <div class="features">
+          <div class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>高考题型全覆盖</h3>
+            <p>涵盖高考数学所有常见题型，系统化学习</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>学霸解题思路</h3>
+            <p>分步骤详细讲解，学习优秀学生的解题方法</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💡</div>
+            <h3>技巧总结</h3>
+            <p>每道题都有关键技巧和知识点总结</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📈</div>
+            <h3>循序渐进</h3>
+            <p>从基础到提高，适合不同水平的学生</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories-section">
+        <h2>选择学习模块</h2>
+        <div class="categories-grid" id="categories-grid">
+          <!-- 分类卡片将通过 JavaScript 动态生成 -->
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- 分类页面 -->
+  <div id="category-page" class="page">
+    <header class="category-header">
+      <a href="#" class="back-button" onclick="showHome()">← 返回首页</a>
+      <div class="category-info">
+        <span class="category-icon-large" id="category-icon"></span>
+        <h1 id="category-name"></h1>
+        <p id="category-description"></p>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="problems-list" id="problems-list">
+        <!-- 题目列表将通过 JavaScript 动态生成 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 题目详情页 -->
+  <div id="problem-page" class="page">
+    <header class="detail-header">
+      <a href="#" class="back-button" onclick="showCategory()" id="back-to-category">← 返回分类</a>
+    </header>
+
+    <div class="container">
+      <div class="problem-content">
+        <div class="problem-info">
+          <div class="problem-title-section">
+            <h1 id="problem-title"></h1>
+            <span class="difficulty-badge" id="problem-difficulty"></span>
+          </div>
+          <div class="tags-section" id="problem-tags">
+            <!-- 标签将通过 JavaScript 动态生成 -->
+          </div>
+        </div>
+
+        <div class="question-box">
+          <h2>📝 题目</h2>
+          <p class="question-text" id="problem-question"></p>
+        </div>
+
+        <div class="solution-section">
+          <div class="solution-header">
+            <h2>💡 学霸解题思路</h2>
+            <button class="show-all-btn" id="show-all-btn" onclick="showAllStepsHandler()">显示全部步骤</button>
+          </div>
+
+          <div class="steps-container" id="steps-container">
+            <!-- 解题步骤将通过 JavaScript 动态生成 -->
+          </div>
+
+          <button class="next-step-btn" id="next-step-btn" onclick="nextStep()" style="display: none;">下一步 →</button>
+        </div>
+
+        <div class="key-points-box">
+          <h2>📌 关键知识点</h2>
+          <ul class="key-points-list" id="key-points-list">
+            <!-- 关键点将通过 JavaScript 动态生成 -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
